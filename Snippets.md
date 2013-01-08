@@ -14,3 +14,8 @@
 * [fsave](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-save.sublime-snippet#L6)
 * [fcopyfrom](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-copyfrom.sublime-snippet#L6)
 * [fcopyto](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-copyto.sublime-snippet#L6)
+* [fconcat](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-concat.sublime-snippet#L6)
+* [fconfig](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-config.sublime-snippet#L6)
+* [fdry](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-dry.sublime-snippet#L7)
+* [frepeat](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-repeat.sublime-snippet#L8)
+* [froute](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-route.sublime-snippet#L10)
