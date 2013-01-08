@@ -19,3 +19,4 @@
 * [fdry](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-dry.sublime-snippet#L7)
 * [frepeat](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-repeat.sublime-snippet#L8)
 * [froute](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-route.sublime-snippet#L10)
+* [fclass](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-class.sublime-snippet#L18)
