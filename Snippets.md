@@ -21,3 +21,4 @@
 * [froute](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-route.sublime-snippet#L10)
 * [fclass](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-class.sublime-snippet#L18)
 * [finc](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-includetag.sublime-snippet#L6)
+* [fauditmail] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-audit-email.sublime-snippet#L6)
