@@ -23,3 +23,4 @@
 * [finc](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-includetag.sublime-snippet#L6)
 * [fauditmail] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-audit-email.sublime-snippet#L6)
 * [ffunc] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-method.sublime-snippet#L15)
+* [fexec] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-dbexec.sublime-snippet#L6)
