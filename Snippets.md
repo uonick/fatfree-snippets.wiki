@@ -24,3 +24,7 @@
 * [fauditmail] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-audit-email.sublime-snippet#L6)
 * [ffunc] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-method.sublime-snippet#L15)
 * [fexec] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-dbexec.sublime-snippet#L6)
+* [fbase] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-base64.sublime-snippet#L6)
+* [fcopy] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-copy.sublime-snippet#L6)
+* [fread] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-read.sublime-snippet#L6)
+* [fwrite] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-write.sublime-snippet#L6)
