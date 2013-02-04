@@ -29,3 +29,4 @@
 * [fread] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-read.sublime-snippet#L6)
 * [fwrite] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-write.sublime-snippet#L6)
 * [flog] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-log.sublime-snippet#L6)
+* [fslug] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-slug.sublime-snippet#L6)
