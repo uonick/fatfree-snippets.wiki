@@ -28,3 +28,4 @@
 * [fcopy] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-copy.sublime-snippet#L6)
 * [fread] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-read.sublime-snippet#L6)
 * [fwrite] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-write.sublime-snippet#L6)
+* [flog] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-log.sublime-snippet#L6)
