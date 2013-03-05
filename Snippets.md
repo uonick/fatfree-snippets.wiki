@@ -31,3 +31,4 @@
 * [flog] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-log.sublime-snippet#L6)
 * [fslug] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-slug.sublime-snippet#L6)
 * [ferror] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-error.sublime-snippet#L3)
+* [fupd] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-update.sublime-snippet#L6)
