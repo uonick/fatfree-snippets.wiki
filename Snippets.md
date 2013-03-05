@@ -1,34 +1,51 @@
-### Here aviable snippets:
+## Aviable snippets:
 
-* [fget](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-get.sublime-snippet#L6)
-* [fset](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-set.sublime-snippet#L6)
+### Database snippets:
+* [fupd] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-update.sublime-snippet#L6)
+* [flog] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-log.sublime-snippet#L6)
 * [fclear](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-clear.sublime-snippet#L6)
-* [fexists](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-exists.sublime-snippet#L6)
-* [fmset](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-mset.sublime-snippet#L10)
 * [fload](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-load.sublime-snippet#L6)
-* [frender](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-template.sublime-snippet#L6)
 * [freset](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-reset.sublime-snippet#L6)
-* [fcheck](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-check.sublime-snippet#L9)
 * [fmapper](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-mapper.sublime-snippet#L6)
-* [freroute](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-reroute.sublime-snippet#L6)
 * [fsave](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-save.sublime-snippet#L6)
-* [fcopyfrom](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-copyfrom.sublime-snippet#L6)
-* [fcopyto](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-copyto.sublime-snippet#L6)
-* [fconcat](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-concat.sublime-snippet#L6)
-* [fconfig](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-config.sublime-snippet#L6)
 * [fdry](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-dry.sublime-snippet#L7)
-* [frepeat](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-repeat.sublime-snippet#L8)
+* [fexec] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-dbexec.sublime-snippet#L6)
+
+### Code snippets:
+* [ferror] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-error.sublime-snippet#L3)
+* [fslug] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-slug.sublime-snippet#L6)
+* [fmset](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-mset.sublime-snippet#L10)
+* [freroute](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-reroute.sublime-snippet#L6)
+* [fcopyfrom](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-copyfrom.sublime-snippet#L6)
 * [froute](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-route.sublime-snippet#L10)
 * [fclass](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-class.sublime-snippet#L18)
-* [finc](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-includetag.sublime-snippet#L6)
-* [fauditmail] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-audit-email.sublime-snippet#L6)
 * [ffunc] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-method.sublime-snippet#L15)
-* [fexec] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-dbexec.sublime-snippet#L6)
 * [fbase] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-base64.sublime-snippet#L6)
 * [fcopy] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-copy.sublime-snippet#L6)
+
+### Test snippets:
+* [fexists](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-exists.sublime-snippet#L6)
+* [fauditmail] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-audit-email.sublime-snippet#L6)
+
+
+### Filesystem snippets:
 * [fread] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-read.sublime-snippet#L6)
 * [fwrite] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-write.sublime-snippet#L6)
-* [flog] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-log.sublime-snippet#L6)
-* [fslug] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-slug.sublime-snippet#L6)
-* [ferror] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-error.sublime-snippet#L3)
-* [fupd] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-update.sublime-snippet#L6)
+* [fconfig](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-config.sublime-snippet#L6)
+
+
+### Request snippets:
+* [fget](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-get.sublime-snippet#L6)
+* [fset](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-set.sublime-snippet#L6)
+
+
+### Template snippets:
+* [frender](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-template.sublime-snippet#L6)
+* [fcheck](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-check.sublime-snippet#L9)
+* [frepeat](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-repeat.sublime-snippet#L8)
+* [finc](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-includetag.sublime-snippet#L6)
+
+
+### Array snippets
+* [fcopyto](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-copyto.sublime-snippet#L6)
+* [fconcat](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-concat.sublime-snippet#L6)
