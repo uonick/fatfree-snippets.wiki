@@ -1,5 +1,9 @@
 ## Aviable snippets:
 
+### System snippets:
+* [freq] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-require.sublime-snippet#L3)
+* [frun] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-run.sublime-snippet#L3)
+
 ### Database snippets:
 * [fupd] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-update.sublime-snippet#L6)
 * [flog] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-log.sublime-snippet#L6)
