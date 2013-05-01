@@ -49,6 +49,7 @@
 * [fcheck](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-check.sublime-snippet#L9)
 * [frepeat](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-repeat.sublime-snippet#L8)
 * [finc](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-includetag.sublime-snippet#L6)
+* [fbase] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-base.sublime-snippet#L3)
 
 
 ### Array snippets
