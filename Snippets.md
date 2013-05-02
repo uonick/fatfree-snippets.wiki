@@ -4,6 +4,8 @@
 * [freq] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-require.sublime-snippet#L3)
 * [frun] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-run.sublime-snippet#L3)
 * [fcontr] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-controller.sublime-snippet#L3)
+* [fbefore] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-beforeroute.sublime-snippet#L3)
+* [fafter] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-afterroute.sublime-snippet#L3)
 
 ### Database snippets:
 * [fupd] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-update.sublime-snippet#L6)
