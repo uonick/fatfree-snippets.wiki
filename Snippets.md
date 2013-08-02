@@ -35,6 +35,7 @@
 * [ffunc](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-method.sublime-snippet#L15)
 * [fbase](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-base64.sublime-snippet#L6)
 * [fcopy](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-copy.sublime-snippet#L6)
+* [fdump] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-dump.sublime-snippet#L3)
 
 ### Test snippets:
 * [fexists](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-exists.sublime-snippet#L6)
