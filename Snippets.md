@@ -12,6 +12,7 @@
 ### Database snippets:
 * [fbegin] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-begin.sublime-snippet#L3)
 * [fclear](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-clear.sublime-snippet#L6)
+* [fcount] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-dbcount.sublime-snippet#L6)
 * [fcomm](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-commit.sublime-snippet#L3)
 * [fdry](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-dry.sublime-snippet#L7)
 * [fexec](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-dbexec.sublime-snippet#L6)
