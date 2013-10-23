@@ -67,6 +67,7 @@
 
 
 ### Array snippets
+* [fcast] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-cast.sublime-snippet#L6)
 * [fcopyto](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-copyto.sublime-snippet#L6)
 * [fconcat](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-concat.sublime-snippet#L6)
 * [fsplit](https://github.com/uonick/fatfree-snippets/blob/e7e176274580bf08ff5326743151dd845267d7a6/fatfree-split.sublime-snippet#L3)
