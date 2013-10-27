@@ -17,6 +17,7 @@
 * [fdry](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-dry.sublime-snippet#L7)
 * [fexec](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-dbexec.sublime-snippet#L6)
 * [flast](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-lastinsert.sublime-snippet#L3)
+* [finsert] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-insert.sublime-snippet#L6)
 * [fload](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-load.sublime-snippet#L6)
 * [flog](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-log.sublime-snippet#L6)
 * [fmapper](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-mapper.sublime-snippet#L6)
