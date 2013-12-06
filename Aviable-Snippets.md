@@ -1,5 +1,3 @@
-## Aviable snippets:
-
 ### System snippets:
 * [fafter](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-afterroute.sublime-snippet#L3)
 * [fbefore](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-beforeroute.sublime-snippet#L3)
