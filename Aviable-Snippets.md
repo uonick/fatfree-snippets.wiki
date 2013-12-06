@@ -37,9 +37,11 @@
 * [freroute](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-reroute.sublime-snippet#L6)
 * [froute](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-route.sublime-snippet#L10)
 * [fscrub](https://github.com/uonick/fatfree-snippets/blob/e7e176274580bf08ff5326743151dd845267d7a6/fatfree-scrub.sublime-snippet#L3)
+* [fser] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-serialize.sublime-snippet#L3)
 * [fsign](https://github.com/uonick/fatfree-snippets/blob/e7e176274580bf08ff5326743151dd845267d7a6/fatfree-sign.sublime-snippet#L3)
 * [fslug](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-slug.sublime-snippet#L6)
 * [ftype](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-type.sublime-snippet#L3)
+* [funser] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-unserialize.sublime-snippet#L3)
 
 ### Test snippets:
 * [fexists](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-exists.sublime-snippet#L6)
