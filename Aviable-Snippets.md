@@ -21,6 +21,7 @@
 * [fmapper](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-mapper.sublime-snippet#L6)
 * [freset](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-reset.sublime-snippet#L6)
 * [fsave](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-save.sublime-snippet#L6)
+* [fsess] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-sessionobject.sublime-snippet#L6)
 * [fupd](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-update.sublime-snippet#L6)
 
 ### Code snippets:
