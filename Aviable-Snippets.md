@@ -1,3 +1,6 @@
+### [Fat-Free API Reference] (http://fatfreeframework.com/api-reference)
+***
+
 ### System snippets:
 * [fafter](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-afterroute.sublime-snippet#L3)
 * [fbefore](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-beforeroute.sublime-snippet#L3)
@@ -29,11 +32,13 @@
 * [fclass](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-class.sublime-snippet#L18)
 * [fcopy](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-copy.sublime-snippet#L6)
 * [fcopyfrom](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-copyfrom.sublime-snippet#L6)
+* [fdev] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-fdev.sublime-snippet#L6)
 * [fdump] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-dump.sublime-snippet#L3)
 * [ferror](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-error.sublime-snippet#L3)
 * [ffunc](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-method.sublime-snippet#L15)
 * [fmset](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-mset.sublime-snippet#L10)
 * [freroute](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-reroute.sublime-snippet#L6)
+* [fref] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-ref.sublime-snippet#L6)
 * [froute](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-route.sublime-snippet#L10)
 * [fscrub](https://github.com/uonick/fatfree-snippets/blob/e7e176274580bf08ff5326743151dd845267d7a6/fatfree-scrub.sublime-snippet#L3)
 * [fser] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-serialize.sublime-snippet#L3)
