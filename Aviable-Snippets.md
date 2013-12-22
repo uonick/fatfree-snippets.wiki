@@ -32,7 +32,7 @@
 * [fclass](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-class.sublime-snippet#L18)
 * [fcopy](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-copy.sublime-snippet#L6)
 * [fcopyfrom](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-copyfrom.sublime-snippet#L6)
-* [fdev] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-fdev.sublime-snippet#L6)
+* [fdev] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-devoid.sublime-snippet#L6)
 * [fdump] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-dump.sublime-snippet#L3)
 * [ferror](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-error.sublime-snippet#L3)
 * [ffunc](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-method.sublime-snippet#L15)
