@@ -38,6 +38,7 @@
 * [fdump](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-dump.sublime-snippet#L3)
 * [ferror](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-error.sublime-snippet#L3)
 * [ffunc](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-method.sublime-snippet#L15)
+* [floop](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-loop.sublime-snippet#L3)
 * [fmset](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-mset.sublime-snippet#L10)
 * [freroute](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-reroute.sublime-snippet#L6)
 * [fref](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-ref.sublime-snippet#L6)
