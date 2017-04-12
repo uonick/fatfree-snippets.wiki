@@ -12,20 +12,20 @@
 
 
 ### Database snippets:
-* [fbegin] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-begin.sublime-snippet#L3)
+* [fbegin](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-begin.sublime-snippet#L3)
 * [fclear](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-clear.sublime-snippet#L6)
-* [fcount] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-dbcount.sublime-snippet#L6)
+* [fcount](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-dbcount.sublime-snippet#L6)
 * [fcomm](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-commit.sublime-snippet#L3)
 * [fdry](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-dry.sublime-snippet#L7)
 * [fexec](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-dbexec.sublime-snippet#L6)
 * [flast](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-lastinsert.sublime-snippet#L3)
-* [finsert] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-insert.sublime-snippet#L6)
+* [finsert](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-insert.sublime-snippet#L6)
 * [fload](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-load.sublime-snippet#L6)
 * [flog](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-log.sublime-snippet#L6)
 * [fmapper](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-mapper.sublime-snippet#L6)
 * [freset](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-reset.sublime-snippet#L6)
 * [fsave](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-save.sublime-snippet#L6)
-* [fsess] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-sessionobject.sublime-snippet#L6)
+* [fsess](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-sessionobject.sublime-snippet#L6)
 * [fupd](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-update.sublime-snippet#L6)
 
 ### Code snippets:
@@ -72,9 +72,9 @@
 * [frepeat](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-repeat.sublime-snippet#L8)
 * [finc](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-includetag.sublime-snippet#L6)
 * [fbase](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-base.sublime-snippet#L3)
-* [fkey] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-set-tpl.sublime-snippet#L6)
-* [ftrue]  (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-short-truefalse.sublime-snippet#L6)
-* [fval] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-template-value.sublime-snippet#L6)
+* [fkey](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-set-tpl.sublime-snippet#L6)
+* [ftrue](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-short-truefalse.sublime-snippet#L6)
+* [fval](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-template-value.sublime-snippet#L6)
 
 
 ### Array snippets
@@ -82,5 +82,5 @@
 * [fcopyto](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-copyto.sublime-snippet#L6)
 * [fconcat](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-concat.sublime-snippet#L6)
 * [fsplit](https://github.com/uonick/fatfree-snippets/blob/e7e176274580bf08ff5326743151dd845267d7a6/fatfree-split.sublime-snippet#L3)
-* [fscv] (https://github.com/uonick/fatfree-snippets/blob/7201798db38cd88a71342bdadf2d00fa79d8d0e8/fatfree-csv.sublime-snippet#L3)
-* [fpop] (https://github.com/uonick/fatfree-snippets/blob/master/fatfree-pop.sublime-snippet#L3)
+* [fscv](https://github.com/uonick/fatfree-snippets/blob/7201798db38cd88a71342bdadf2d00fa79d8d0e8/fatfree-csv.sublime-snippet#L3)
+* [fpop](https://github.com/uonick/fatfree-snippets/blob/master/fatfree-pop.sublime-snippet#L3)
